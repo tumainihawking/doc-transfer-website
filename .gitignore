@@ -1,0 +1,20 @@
+node_modules/
+.venv/
+dist/
+.cache/
+.runtime/
+.DS_Store
+*.log
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 本机个人素材与快捷指令
+/子涵照片/
+/快速指令/
+*.textClipping
+*.textclipping
